@@ -1,0 +1,3 @@
+# CI·단위 시험용 (벤치·Ultralytics 실추론은 로컬)
+numpy>=1.24
+opencv-python-headless>=4.8

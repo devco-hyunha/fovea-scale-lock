@@ -1,0 +1,15 @@
+---
+description: Fovea 오버레이 게이트 — 라우터·문서 정합·SRP 100줄 (AGENTS/PROJECT_RULES 보충)
+alwaysApply: true
+---
+
+# Fovea 오버레이 게이트
+
+정본: `docs/PROJECT_RULES.md`, `AGENTS.md` 오버레이. 마커·HARNESS는 읽기 전용.
+
+- 요청마다 harness-router → 플레이북 하나 → 강제 Read. 건너뛰고 구현·초안·폴더 조작 금지.
+- 착수 전 점검 표 없이 승인 요청 금지.
+- 문서 연쇄는 매 작업. 상태 줄 ≠ git 실표면 커밋 금지. 병합 뒤 문서만 고치는 순서 뒤집기 금지.
+- done 후 빈 대기 금지 → plan/project-plan 칸.
+- 책임≥2면 줄 수·「여기만 씀」·「시험이라서」무관 파일 분리 필수. 100줄 초과(책임1)=검토. 201줄+=분리 필수. §6.3 표 필수. 표 없이 PASS 금지.
+- 브랜치 `feature/<성격>` (번호 금지). 폴더/경로를 사람 확인 없이 새로 만들지 않음.
