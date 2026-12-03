@@ -4,9 +4,9 @@
 
 | 문서 | 상태 |
 |------|------|
-| [docs/product/main.md](docs/product/main.md) | planned |
+| [docs/product/main.md](docs/product/main.md) | done |
 | [docs/research/001-spatial-fovea-region-scan.md](docs/research/001-spatial-fovea-region-scan.md) | draft |
-| [docs/tasks/001-poc-spatial-fovea-region-scan.md](docs/tasks/001-poc-spatial-fovea-region-scan.md) | planned |
+| [docs/tasks/001-poc-spatial-fovea-region-scan.md](docs/tasks/001-poc-spatial-fovea-region-scan.md) | done |
 | [docs/PROJECT_RULES.md](docs/PROJECT_RULES.md) | — |
 | [AGENTS.md](AGENTS.md) | — |
 | [LICENSE](LICENSE) | MIT |
