@@ -1,6 +1,7 @@
 # Fovea Scale Lock — 제품 방향
 
-상태: planned  
+상태: done  
+
 리서치: [docs/research/001-spatial-fovea-region-scan.md](../research/001-spatial-fovea-region-scan.md)  
 작업: [docs/tasks/001-poc-spatial-fovea-region-scan.md](../tasks/001-poc-spatial-fovea-region-scan.md)  
 규칙: [docs/PROJECT_RULES.md](../PROJECT_RULES.md)
